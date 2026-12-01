@@ -1,4 +1,4 @@
-# Biling-Paper: Side-by-Side Academic Paper Translator
+# Biling-Paper: Side-by-Side Academic Paper Translator for Non-english Scholars
 
 [![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-1B2A4A?logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3)
 [![Zero API](https://img.shields.io/badge/API%20Key-None%20(100%25%20Local)-2563EB)](#how-it-works)
@@ -19,7 +19,7 @@
 > YouTube 시연 영상이 곧 업데이트됩니다. (병렬 모드 활성화 → Google 번역 실행 → 문장 호버·클릭 고정 대조 시연)
 
 <!-- YouTube 업로드 후 아래 주석을 해제하고 <YOUTUBE_VIDEO_ID>만 교체하세요!
-[![Biling-Paper Demo Video](https://img.youtube.com/vi/<YOUTUBE_VIDEO_ID>/maxresdefault.jpg)](https://youtu.be/<YOUTUBE_VIDEO_ID>)
+[![Biling-Paper Demo Video](https://img.youtube.com/vi/<watch?v=ltW9J7o6Gm4&list=PLUb2_xNy73fk&index=1>/maxresdefault.jpg)](https://youtu.be/<YOUTUBE_VIDEO_ID>)
 
 ▶️ [YouTube에서 시연 영상 보기 / Watch on YouTube](https://youtu.be/<YOUTUBE_VIDEO_ID>)
 -->
