@@ -7,8 +7,22 @@
 
 **Language:** [🇰🇷 한국어](#한국어) · [🇺🇸 English](#english)
 
+> **비영어권 초기 연구자·대학원생을 위한 무료 논문 병렬 번역 뷰어**  
+> 별도의 API 키나 유료 구독 없이 크롬 내장 Google 번역만으로 영어 학술 논문의 **원문과 번역문을 문단·문장 단위로 나란히** 읽고 호버로 대조할 수 있습니다. (100% 브라우저 로컬 동작)
+>
 > **Built for non-native early-career researchers & graduate students.**  
 > Read English academic paper web pages **side-by-side** with your native language using Chrome's built-in Google Translate — **no API key, no subscription, 100% local in your browser.**
+
+## 🎬 Demo Video / 시연 영상
+
+> 📹 **시연 영상 준비 중 / Demo Video Coming Soon**  
+> YouTube 시연 영상이 곧 업데이트됩니다. (병렬 모드 활성화 → Google 번역 실행 → 문장 호버·클릭 고정 대조 시연)
+
+<!-- YouTube 업로드 후 아래 주석을 해제하고 <YOUTUBE_VIDEO_ID>만 교체하세요!
+[![Biling-Paper Demo Video](https://img.youtube.com/vi/<YOUTUBE_VIDEO_ID>/maxresdefault.jpg)](https://youtu.be/<YOUTUBE_VIDEO_ID>)
+
+▶️ [YouTube에서 시연 영상 보기 / Watch on YouTube](https://youtu.be/<YOUTUBE_VIDEO_ID>)
+-->
 
 ---
 
