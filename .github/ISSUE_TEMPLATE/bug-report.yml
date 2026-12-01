@@ -1,0 +1,36 @@
+name: 🐛 Bug Report / 버그 제보
+description: Report a bug in shortcuts, popup UI, sentence hover sync, or Clean Restore. / 단축키, 팝업, 문장 호버 연동 등 기능 오류를 제보해 주세요.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description / 버그 내용
+      placeholder: What happened vs. what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce / 재현 순서
+      placeholder: |
+        1. Open ...
+        2. Activate Biling-Paper (Alt+Shift+P / Option+Shift+P)
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: OS & Chrome Version / OS 및 크롬 버전
+      placeholder: e.g., macOS 15 / Chrome 131 / Biling-Paper v1.0.0
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or Console Errors / 스크린샷 또는 콘솔 에러 (선택)
+      placeholder: Paste screenshots or DevTools error messages if available.
+    validations:
+      required: false

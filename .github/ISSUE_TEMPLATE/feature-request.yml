@@ -1,0 +1,26 @@
+name: 💡 Feature Request / 기능 제안 및 피드백
+description: Suggest an improvement or new feature for Biling-Paper. / 추가되면 좋을 기능이나 사용성 개선 아이디어를 자유롭게 제안해 주세요.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Need / 어떤 불편함이나 니즈가 있나요?
+      placeholder: Describe the reading workflow problem you'd like to solve.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Idea / 원하는 동작 방식
+      placeholder: How would you like this feature to work?
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context / 참고 사항 (선택)
+      placeholder: Platforms you frequently read, mockups, or screenshots.
+    validations:
+      required: false

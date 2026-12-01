@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Biling-Paper: Side-by-Side Academic Paper Translator",
+  "short_name": "Biling-Paper",
+  "version": "1.0.0",
+  "description": "비영어권 연구자를 위한 영어 학술 논문 원문·번역 병렬 뷰어. API 키 없이 크롬 구글 번역과 연동해 문단 대조 및 문장 호버 하이라이트를 제공합니다.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Biling-Paper — 논문 원문·번역 병렬 뷰어 (Alt+Shift+P)",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "toggle-parallel": {
+      "suggested_key": {
+        "default": "Alt+Shift+P",
+        "mac": "Alt+Shift+P"
+      },
+      "description": "병렬 보기 켜기 / 끄기"
+    }
+  }
+}

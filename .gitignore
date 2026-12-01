@@ -1,0 +1,12 @@
+# macOS / OS files
+.DS_Store
+Thumbs.db
+._*
+
+# Packaging / temporary artifacts
+*.zip
+*.crx
+*.pem
+*.log
+tmp/
+dist/

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Biling-Paper in your research workflow or wish to credit this tool, please cite it as below."
+type: software
+title: "Biling-Paper: Side-by-Side Academic Paper Translator"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: GPL-3.0
+repository-code: "https://github.com/chiyoung3927/Biling-Paper"
+url: "https://github.com/chiyoung3927/Biling-Paper"
+authors:
+  - alias: "chiyoung3927"
+keywords:
+  - chrome-extension
+  - academic-papers
+  - bilingual-reading
+  - translation-viewer
+  - research-tools

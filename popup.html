@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biling-Paper</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="Biling-Paper" class="brand-icon" width="24" height="24" />
+        <div class="brand-text">
+          <h1>Biling-Paper</h1>
+          <p class="subtitle">Side-by-Side Academic Paper Translator</p>
+        </div>
+      </div>
+      <span id="statusPill" class="status-pill status-off">대기</span>
+    </header>
+
+    <section class="action-section">
+      <button id="toggleBtn" type="button" class="toggle-btn" aria-pressed="false">
+        <span class="toggle-label" id="toggleLabel">병렬 보기 켜기</span>
+        <kbd class="shortcut-badge" id="shortcutBadge">Alt+Shift+P</kbd>
+      </button>
+      <div id="feedbackBox" class="feedback-box hidden" role="alert"></div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="controls">
+      <!-- Layout Mode -->
+      <div class="control-group">
+        <label class="group-label">배치 방식</label>
+        <div class="segmented" role="radiogroup" aria-label="배치 방식">
+          <button
+            type="button"
+            class="seg-btn active"
+            data-layout="side"
+            role="radio"
+            aria-checked="true"
+          >
+            좌우 병렬
+          </button>
+          <button
+            type="button"
+            class="seg-btn"
+            data-layout="stacked"
+            role="radio"
+            aria-checked="false"
+          >
+            상하 대조
+          </button>
+        </div>
+      </div>
+
+      <!-- Split Ratio Slider -->
+      <div class="control-group" id="ratioGroup">
+        <div class="ratio-header">
+          <label class="group-label" for="ratioSlider">좌우 비율</label>
+          <span id="ratioValue" class="ratio-value">원문 50% : 번역 50%</span>
+        </div>
+        <input
+          id="ratioSlider"
+          type="range"
+          min="40"
+          max="60"
+          step="1"
+          value="50"
+          aria-label="좌우 비율 조절"
+        />
+        <div class="ratio-ticks">
+          <span>40:60</span>
+          <span>50:50</span>
+          <span>60:40</span>
+        </div>
+      </div>
+
+      <!-- Checkbox Options -->
+      <div class="options-list">
+        <label class="option-row" for="expandWidthChk">
+          <span class="option-copy">
+            <span class="option-title">사이드바 숨기기 및 본문 폭 확장</span>
+            <span class="option-desc">2단 가독성을 위해 본문 폭을 최대 1400px로 확장</span>
+          </span>
+          <input id="expandWidthChk" type="checkbox" class="switch-input" checked />
+          <span class="switch-track" aria-hidden="true"></span>
+        </label>
+
+        <label class="option-row" for="excludeRefChk">
+          <span class="option-copy">
+            <span class="option-title">참고문헌(References) 섹션 제외</span>
+            <span class="option-desc">본문 번역 유지 상태에서 실시간 전환 가능</span>
+          </span>
+          <input id="excludeRefChk" type="checkbox" class="switch-input" checked />
+          <span class="switch-track" aria-hidden="true"></span>
+        </label>
+
+        <label class="option-row" for="sentenceHoverChk">
+          <span class="option-copy">
+            <span class="option-title">문장 호버 연동 &amp; 클릭 고정</span>
+            <span class="option-desc">커서를 올리면 대응 문장 강조 · 클릭 시 고정</span>
+          </span>
+          <input id="sentenceHoverChk" type="checkbox" class="switch-input" checked />
+          <span class="switch-track" aria-hidden="true"></span>
+        </label>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span class="guide-step"><strong>①</strong> 병렬 보기 켜기</span>
+      <span class="guide-arrow">→</span>
+      <span class="guide-step"><strong>②</strong> 크롬 구글 번역 실행</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

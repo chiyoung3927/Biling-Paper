@@ -1,0 +1,209 @@
+/* =========================================================================
+   Biling-Paper — Side-by-Side Academic Paper Translator Styles
+   Injected on-demand via chrome.scripting.insertCSS and removed on restore.
+   ========================================================================= */
+
+html.bi-active {
+  --bi-left-ratio: 50fr;
+  --bi-right-ratio: 50fr;
+  --bi-divider-color: rgba(100, 116, 139, 0.28);
+  --bi-hover-bg: rgba(37, 99, 235, 0.13);
+  --bi-hover-underline: rgba(59, 130, 246, 0.45);
+  --bi-pin-bg: rgba(29, 78, 216, 0.2);
+  --bi-pin-underline: rgba(37, 99, 235, 0.85);
+}
+
+@media (prefers-color-scheme: dark) {
+  html.bi-active {
+    --bi-divider-color: rgba(148, 163, 184, 0.32);
+    --bi-hover-bg: rgba(96, 165, 250, 0.22);
+    --bi-hover-underline: rgba(147, 197, 253, 0.55);
+    --bi-pin-bg: rgba(59, 130, 246, 0.32);
+    --bi-pin-underline: rgba(147, 197, 253, 0.9);
+  }
+}
+
+/* Parallel Row (Side-by-Side Default) */
+html.bi-active .bi-row {
+  display: grid !important;
+  grid-template-columns: var(--bi-left-ratio, 50fr) var(--bi-right-ratio, 50fr);
+  column-gap: 24px;
+  row-gap: 6px;
+  align-items: start;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+html.bi-active .bi-orig,
+html.bi-active .bi-trans {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+/* Prevent site-level white-space: nowrap / inline-flex on long inline citation links from overflowing across columns */
+html.bi-active .bi-orig a,
+html.bi-active .bi-trans a,
+html.bi-active .bi-orig a *:not(math):not(math *):not(.katex):not(.katex *):not(mjx-container):not(mjx-container *):not(code):not(pre),
+html.bi-active .bi-trans a *:not(math):not(math *):not(.katex):not(.katex *):not(mjx-container):not(mjx-container *):not(code):not(pre) {
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+  max-width: 100% !important;
+}
+
+html.bi-active .bi-orig .bi-sent,
+html.bi-active .bi-trans .bi-sent {
+  white-space: normal !important;
+  overflow-wrap: break-word;
+}
+
+html.bi-active .bi-orig a,
+html.bi-active .bi-trans a {
+  flex-wrap: wrap !important;
+}
+
+/* Original Column: subtle lower contrast & divider */
+html.bi-active .bi-orig {
+  opacity: 0.8;
+  padding-right: 18px;
+  border-right: 1px solid var(--bi-divider-color);
+  transition: opacity 0.16s ease;
+}
+
+/* Translated Column: Noto Sans KR typography with Korean word-level line wrapping */
+html.bi-active .bi-trans {
+  padding-left: 4px;
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+html.bi-active .bi-trans p,
+html.bi-active .bi-trans h1,
+html.bi-active .bi-trans h2,
+html.bi-active .bi-trans h3,
+html.bi-active .bi-trans h4,
+html.bi-active .bi-trans li,
+html.bi-active .bi-trans div,
+html.bi-active .bi-trans blockquote {
+  font-family: inherit;
+}
+
+/* Preserve monospace & math typography inside translated column */
+html.bi-active .bi-trans code,
+html.bi-active .bi-trans pre,
+html.bi-active .bi-trans kbd,
+html.bi-active .bi-trans samp {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  word-break: break-word;
+}
+
+html.bi-active .bi-trans math,
+html.bi-active .bi-trans math *,
+html.bi-active .bi-trans mjx-container,
+html.bi-active .bi-trans mjx-container *,
+html.bi-active .bi-trans .MathJax,
+html.bi-active .bi-trans .MathJax *,
+html.bi-active .bi-trans .katex,
+html.bi-active .bi-trans .katex * {
+  font-family: revert;
+}
+
+/* Boost original contrast on hover or pinned sentence */
+html.bi-active .bi-orig:hover,
+html.bi-active .bi-row.bi-row-hover .bi-orig,
+html.bi-active .bi-row.bi-row-pinned .bi-orig {
+  opacity: 1;
+}
+
+/* Keep direct heading/paragraph spacing clean inside list items */
+html.bi-active li.bi-li-host {
+  margin-bottom: 0.45em;
+}
+
+html.bi-active .bi-row-in-li {
+  vertical-align: top;
+}
+
+/* Stacked Layout Mode */
+html.bi-active.bi-layout-stacked .bi-row {
+  grid-template-columns: 1fr;
+  column-gap: 0;
+  row-gap: 8px;
+  margin-bottom: 1em;
+}
+
+html.bi-active.bi-layout-stacked .bi-orig {
+  padding-right: 0;
+  padding-bottom: 8px;
+  border-right: none;
+  border-bottom: 1px dashed var(--bi-divider-color);
+}
+
+html.bi-active.bi-layout-stacked .bi-trans {
+  padding-left: 0;
+}
+
+/* Automatic Responsive Stacked Fallback (<= 900px) */
+@media (max-width: 900px) {
+  html.bi-active .bi-row {
+    grid-template-columns: 1fr !important;
+    column-gap: 0;
+    row-gap: 8px;
+    margin-bottom: 1em;
+  }
+
+  html.bi-active .bi-orig {
+    padding-right: 0;
+    padding-bottom: 8px;
+    border-right: none;
+    border-bottom: 1px dashed var(--bi-divider-color);
+  }
+
+  html.bi-active .bi-trans {
+    padding-left: 0;
+  }
+}
+
+/* =========================================================================
+   Bidirectional Sentence Hover & Click-to-Pin Highlight
+   ========================================================================= */
+
+html.bi-active.bi-hover-enabled .bi-sent {
+  border-radius: 4px;
+  transition: background-color 0.14s ease, box-shadow 0.14s ease;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+html.bi-active.bi-hover-enabled .bi-sent.bi-sent-hover {
+  background-color: var(--bi-hover-bg);
+  box-shadow: inset 0 -1.5px 0 var(--bi-hover-underline);
+}
+
+html.bi-active.bi-hover-enabled .bi-sent.bi-sent-pinned {
+  background-color: var(--bi-pin-bg);
+  box-shadow: inset 0 -2px 0 var(--bi-pin-underline);
+}
+
+/* =========================================================================
+   Container Width Expansion & Sidebar Hiding
+   ========================================================================= */
+
+html.bi-active .bi-wide-ancestor {
+  max-width: min(1400px, 92vw) !important;
+  width: 100% !important;
+  flex: 1 1 100% !important;
+  grid-column: 1 / -1 !important;
+  float: none !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+}
+
+html.bi-active .bi-hidden-sidebar {
+  display: none !important;
+}

@@ -1,0 +1,47 @@
+name: 📰 Broken Journal Site / 학술 사이트 깨짐 제보
+description: Report a journal or academic paper page where paragraphs are skipped or layout overlaps. / 특정 저널 사이트에서 본문 누락이나 레이아웃 겹침을 제보해 주세요.
+title: "[Site] "
+labels: ["site-compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Found a journal site where Biling-Paper doesn't render cleanly? Share the details below so we can improve platform support!  
+        특정 학술 플랫폼에서 화면이 어색하게 표시되나요? 아래 정보를 남겨주시면 빠르게 보완하겠습니다.
+  - type: input
+    id: platform
+    attributes:
+      label: Journal Platform / 학술 플랫폼 이름
+      placeholder: e.g., ScienceDirect, IEEE Xplore, ACM DL, Springer Nature, arXiv HTML
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Paper URL / 문제가 발생한 논문 주소
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: Symptoms / 발생한 증상
+      multiple: true
+      options:
+        - Body paragraphs were not split side-by-side / 본문 문단이 2단 분할되지 않음
+        - Sidebar or TOC overlaps the content / 사이드바·목차가 본문과 겹침
+        - Long links or math overflow across columns / 긴 링크나 수식이 옆 칼럼으로 넘침
+        - Math, code, or citations broke during translation / 수식·코드·인용 번호가 번역 시 깨짐
+        - References section was not excluded / 참고문헌이 제외되지 않음
+        - Page did not restore cleanly on toggle OFF / 원복 후 원래대로 돌아오지 않음
+        - Other / 기타
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & Screenshot / 상세 설명 및 스크린샷
+      description: Paste a screenshot directly here (Ctrl+V / Cmd+V) if possible! / 스크린샷을 바로 붙여넣어 주시면 원인 파악이 훨씬 빠릅니다.
+      placeholder: Mention your popup settings (Side-by-Side vs Stacked, Expand Width ON/OFF, etc.).
+    validations:
+      required: true

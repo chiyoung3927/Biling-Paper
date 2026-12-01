@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E335A"/>
+      <stop offset="100%" stop-color="#13213D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded Navy Background -->
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#bg)"/>
+  <!-- Document Card -->
+  <rect x="18" y="22" width="92" height="84" rx="11" fill="#FFFFFF"/>
+  <!-- Left Column (Original - subtle slate lines) -->
+  <rect x="27" y="34" width="28" height="6" rx="3" fill="#94A3B8"/>
+  <rect x="27" y="48" width="26" height="5" rx="2.5" fill="#CBD5E1"/>
+  <rect x="27" y="59" width="28" height="5" rx="2.5" fill="#CBD5E1"/>
+  <!-- Highlighted synced sentence pair -->
+  <rect x="25" y="70" width="32" height="10" rx="3" fill="#DBEAFE"/>
+  <rect x="27" y="73" width="26" height="4.5" rx="2.25" fill="#1E3A8A"/>
+  <rect x="27" y="86" width="22" height="5" rx="2.5" fill="#CBD5E1"/>
+
+  <!-- Center Divider -->
+  <rect x="62.5" y="30" width="3" height="68" rx="1.5" fill="url(#accent)"/>
+
+  <!-- Right Column (Translated - crisp navy lines) -->
+  <rect x="73" y="34" width="28" height="6" rx="3" fill="#1E335A"/>
+  <rect x="73" y="48" width="26" height="5" rx="2.5" fill="#475569"/>
+  <rect x="73" y="59" width="28" height="5" rx="2.5" fill="#475569"/>
+  <!-- Highlighted synced sentence pair -->
+  <rect x="71" y="70" width="32" height="10" rx="3" fill="#DBEAFE"/>
+  <rect x="73" y="73" width="26" height="4.5" rx="2.25" fill="#1D4ED8"/>
+  <rect x="73" y="86" width="24" height="5" rx="2.5" fill="#475569"/>
+</svg>
