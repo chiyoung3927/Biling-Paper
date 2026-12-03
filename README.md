@@ -30,7 +30,7 @@
 ## 🇰🇷 한국어 안내
 
 ### 소개
-**Biling-Paper**는 비영어권 초기 연구자와 대학원생이 영어 학술 논문 웹페이지를 읽을 때, 별도의 번역 API 키나 유료 서비스 없이 **크롬 내장 페이지 번역(또는 Google 번역 확장 프로그램)**만으로 **원문과 번역문을 문단·문장 단위로 나란히 대조**할 수 있는 경량 Chrome 확장 프로그램(Manifest V3)입니다.
+**Biling-Paper**는 비영어권 연구자와 대학원생이 영어 학술 논문 웹페이지를 읽을 때, 별도의 번역 API 키나 유료 서비스 없이 **크롬 내장 페이지 번역(또는 Google 번역 확장 프로그램)**만으로 **원문과 번역문을 문단·문장 단위로 나란히 대조**할 수 있는 경량 Chrome 확장 프로그램(Manifest V3)입니다.
 
 - **100% 브라우저 로컬 동작**: 외부 서버 전송이나 데이터 수집 없음 (`activeTab`, `scripting`, `storage` 최소 권한만 사용)
 - **빌드 도구 없음**: 순수 HTML/CSS/Vanilla JS로 구성되어 바로 로드 가능
@@ -94,7 +94,7 @@
 ## 🇺🇸 English Guide
 
 ### Overview
-**Biling-Paper** is a lightweight Chrome Extension (Manifest V3) designed for **non-native early-career researchers and graduate students**. It transforms English academic paper web pages into a **side-by-side (or stacked) bilingual layout** that works seamlessly with **Chrome's built-in Google Translate** (or the official Google Translate extension) — requiring **zero translation API keys, zero external servers, and zero build tools**.
+**Biling-Paper** is a lightweight Chrome Extension (Manifest V3) designed for **non-native researchers and graduate students**. It transforms English academic paper web pages into a **side-by-side (or stacked) bilingual layout** that works seamlessly with **Chrome's built-in Google Translate** (or the official Google Translate extension) — requiring **zero translation API keys, zero external servers, and zero build tools**.
 
 ### Key Features
 - **Paragraph-Level Side-by-Side Layout**: Wraps article blocks into CSS Grid pairs — locking the original text (`.bi-orig`, `translate="no"`) while leaving the duplicate (`.bi-trans`) translatable by Chrome.
